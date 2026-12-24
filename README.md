@@ -30,7 +30,7 @@ Business analysis · Strategic analysis · Consulting frameworks · AI transform
 
 ## Featured projects
 
-### [Retail Demand and Inventory Optimisation](https://github.com/Dinesh-0707/retail-demand-inventory-optimisation)
+### [Retail Demand & Inventory Optimisation](https://github.com/Dinesh-0707/retail-demand-inventory-optimisation)
 How much stock should a retailer hold? Probabilistic demand forecasts with LightGBM feed an inventory simulator that compares cost and service levels.<br>
 <sub>Synthetic retail data · Python, SQL, LightGBM</sub>
 
@@ -38,11 +38,11 @@ How much stock should a retailer hold? Probabilistic demand forecasts with Light
 How does weather shift travel between the subway and taxis? An incremental Bronze, Silver and Gold pipeline designed for AWS and Databricks, ending in a Power BI model.<br>
 <sub>Public NYC and weather data · PySpark, dbt, Airflow, Delta Lake</sub>
 
-### [Credit Risk Decision Lab](https://github.com/Dinesh-0707/credit-risk-platform)
+### [Credit Risk Platform](https://github.com/Dinesh-0707/credit-risk-platform)
 Where should a lender set its approval threshold? Calibrated default-risk models with explanations, fairness checks and a policy simulator.<br>
 <sub>Research prototype on public Home Credit data · LightGBM, SHAP</sub>
 
-### [Customer Churn MLOps Platform](https://github.com/Dinesh-0707/customer-churn-mlops)
+### [Customer Churn MLOps](https://github.com/Dinesh-0707/customer-churn-mlops)
 Which customers may leave, and when should the model be retrained? Tracked training, containerised serving and drift monitoring.<br>
 <sub>Synthetic subscription data · XGBoost, MLflow, FastAPI, Docker</sub>
 
@@ -50,7 +50,7 @@ Which customers may leave, and when should the model be retrained? Tracked train
 Which customer behaviours lead to long-term value? A warehouse, predictive and causal analysis, and a decision simulator with simulated business outcomes.<br>
 <sub>Synthetic SaaS data, with a separate analysis of Google's GA4 sample · dbt, PostgreSQL, CatBoost</sub>
 
-### [Emotion and Speaker Verification](https://github.com/Dinesh-0707/emotion-speaker-verification)
+### [Emotion & Speaker Verification](https://github.com/Dinesh-0707/emotion-speaker-verification)
 How does emotion affect voice verification? A cross-corpus study of three neural speaker models, building on my MSc dissertation.<br>
 <sub>Independent research on acted speech corpora · PyTorch, ECAPA-TDNN, WavLM</sub>
 
@@ -58,8 +58,8 @@ How does emotion affect voice verification? A cross-corpus study of three neural
 
 Independent projects built from public information. They were not client engagements, and neither company commissioned or endorsed them.
 
-- **[Microsoft: AI and Business Transformation](https://github.com/Dinesh-0707/microsoft-ai-strategy)**: how Microsoft could create long-term value from AI while keeping customer trust.
-- **[Ørsted: Energy Transition Strategy](https://github.com/Dinesh-0707/orsted-energy-transition)**: where, how and at what return Ørsted could invest from 2027.
+- **[Microsoft AI Strategy Analysis](https://github.com/Dinesh-0707/microsoft-ai-strategy)**: how Microsoft could create long-term value from AI while keeping customer trust.
+- **[Ørsted Energy Transition Analysis](https://github.com/Dinesh-0707/orsted-energy-transition)**: where, how and at what return Ørsted could invest from 2027.
 
 ## Education
 
