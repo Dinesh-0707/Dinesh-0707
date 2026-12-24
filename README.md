@@ -34,7 +34,7 @@ Business analysis · Strategic analysis · Consulting frameworks · AI transform
 How much stock should a retailer hold? Probabilistic demand forecasts with LightGBM feed an inventory simulator that compares cost and service levels.<br>
 <sub>Synthetic retail data · Python, SQL, LightGBM</sub>
 
-### [NYC Mobility Lakehouse](https://github.com/Dinesh-0707/Cloud-Data-Engineering-platform)
+### [NYC Mobility Lakehouse](https://github.com/Dinesh-0707/nyc-mobility-lakehouse)
 How does weather shift travel between the subway and taxis? An incremental Bronze, Silver and Gold pipeline designed for AWS and Databricks, ending in a Power BI model.<br>
 <sub>Public NYC and weather data · PySpark, dbt, Airflow, Delta Lake</sub>
 
@@ -42,7 +42,7 @@ How does weather shift travel between the subway and taxis? An incremental Bronz
 Where should a lender set its approval threshold? Calibrated default-risk models with explanations, fairness checks and a policy simulator.<br>
 <sub>Research prototype on public Home Credit data · LightGBM, SHAP</sub>
 
-### [Customer Churn MLOps Platform](https://github.com/Dinesh-0707/Mlops)
+### [Customer Churn MLOps Platform](https://github.com/Dinesh-0707/customer-churn-mlops)
 Which customers may leave, and when should the model be retrained? Tracked training, containerised serving and drift monitoring.<br>
 <sub>Synthetic subscription data · XGBoost, MLflow, FastAPI, Docker</sub>
 
