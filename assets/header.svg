@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t">
+  <title id="t">Dinesh Navaneethan. Data Science, Artificial Intelligence, Business Strategy</title>
+  <rect width="960" height="300" rx="16" fill="#0B1B33"/>
+  <g stroke="#22D3EE" fill="none" stroke-width="1.5" opacity="0.22">
+    <path d="M690 0 L760 70 L870 70 L960 160"/>
+    <path d="M780 0 L830 50 L960 50"/>
+    <path d="M0 232 L80 232 L148 300"/>
+  </g>
+  <g fill="#22D3EE" opacity="0.55">
+    <circle cx="760" cy="70" r="4"/><circle cx="870" cy="70" r="4"/><circle cx="830" cy="50" r="4"/><circle cx="80" cy="232" r="4"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="480" y="142" font-size="66" font-weight="700" fill="#F8FAFC">Dinesh Navaneethan</text>
+    <rect x="432" y="170" width="96" height="4" rx="2" fill="#22D3EE"/>
+    <text x="480" y="222" font-size="29" fill="#A5E8F5">Data Science · Artificial Intelligence · Business Strategy</text>
+  </g>
+</svg>
