@@ -45,10 +45,11 @@ The six pinned repositories below have the full write-ups. In brief:
 
 ## Business and strategy research
 
-Independent projects built from public information. They were not client engagements, and neither company commissioned or endorsed them.
+Independent projects built from public information. They were not client engagements, and none of the companies commissioned or endorsed them.
 
 - **[Microsoft AI Strategy Analysis](https://github.com/Dinesh-0707/microsoft-ai-strategy)**: how Microsoft could create long-term value from AI while keeping customer trust.
 - **[Ørsted Energy Transition Analysis](https://github.com/Dinesh-0707/orsted-energy-transition)**: where, how and at what return Ørsted could invest from 2027.
+- **[Unilever Market Entry Analysis](https://github.com/Dinesh-0707/unilever-market-entry)**: where Unilever could launch premium skin care, and how to enter.
 
 ## Education
 
